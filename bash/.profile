@@ -26,10 +26,10 @@ if [ -d "$HOME/.local/bin" ] ; then
     PATH="$HOME/.local/bin:$PATH"
 fi
 
-BITCOIN="/home/ecavero/bitcoin-31.1/bin/"
+BITCOIN="/home/ecavero/bitcoin-32.1//bin/"
 PATH="$BITCOIN:$PATH"
 
-ECLAIR="/home/ecavero/eclair-node-0.14.5-01384e9/bin"
+ECLAIR="/home/ecavero/eclair-node-0.14.9-685cea5/bin"
 PATH="$ECLAIR:$PATH"
 
 
